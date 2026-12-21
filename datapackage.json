@@ -1,0 +1,211 @@
+{
+  "accrual_periodicity": "annually",
+  "additional_limitations": "",
+  "citation": "HCAI – Oral Health Provider Supply and Non-Traumatic Dental Emergency Department Visits",
+  "contact_email": "dataandreports@hcai.ca.gov",
+  "data_collection_tool": "HCAI Patient Level Administrative Data https://hcai.ca.gov/data-and-reports/submit-data/patient-data/ HCAI License Renewal Survey (https://hcai.ca.gov/workforce-capacity/workforce-data/), Department of Consumer Affairs Licensure Data",
+  "data_license": "Terms of Use",
+  "de_identification_method": "",
+  "description": "These datasets contain emergency department visit rates for non-traumatic dental conditions as well as dentists and other oral health professionals who treat these conditions per county. Rates are displayed per 100,000 population. Higher emergency department visit rates for non-traumatic dental conditions may indicate a need for greater access to quality outpatient dental care. Lower dentist supply rates and oral health professional supply rates may indicate a greater need for oral health professionals in the area. Funding sources by condition are shown as percentages of dental-related emergency department visits. Counties are also grouped according to the Office of Health Workforce Development (OHWD) regions. See the diagnosis group to dentist and oral health professional list below to see which specialists would be needed to prevent/and or treat each dental-related diagnosis group.",
+  "geo_coverage": "Statewide",
+  "geographic_granularity": "county",
+  "keywords": [
+    "caries",
+    "cavities",
+    "dental",
+    "dentist",
+    "department of health access and information",
+    "emergency department",
+    "hcai",
+    "healthcare information",
+    "non-traumatic",
+    "oral health",
+    "orthodontic assistant",
+    "outpatient",
+    "payer",
+    "prevention",
+    "primary care",
+    "rdc",
+    "registered dental assistant",
+    "registered dental hygienist",
+    "research data center",
+    "specialist",
+    "tooth loss"
+  ],
+  "limitations": "Limitations",
+  "name": "oral-health-provider-supply-and-non-traumatic-dental-emergency-department-visits",
+  "program_web_page": "https://hcai.ca.gov/visualizations/ ",
+  "related_resources": "https://www.astdd.org/docs/recommended-guidelines-for-surveillance-of-ntdc-in-eds.pdf",
+  "resources": [
+    {
+      "description": "These datasets contain emergency department visit rates for non-traumatic dental conditions as well as professional supply rates for dentists and other oral health professionals who treat these conditions per county. Rates are displayed per 100,000 population. Higher emergency department visit rates for non-traumatic dental conditions may indicate a need for greater access to quality outpatient dental care. Lower dentist supply rates and oral health professional supply rates may indicate a greater need for oral health professionals in the area. Funding sources by condition are shown as percentages of dental-related emergency department visits. Counties are also grouped according to the Office of Health Workforce Development (OHWD) regions.",
+      "format": "CSV",
+      "hash": "d5bf0bcce108b5ea1a15cef37f6b5316",
+      "name": "oral-health-professional-supply-and-non-traumatic-dental-emergency-department-visits",
+      "path": "oral-health-professional-supply-and-non-traumatic-dental-emergency-department-visits.csv",
+      "schema": {
+        "fields": [
+          {
+            "description": "County in which the patient resided\r\n",
+            "name": "county",
+            "title": "County",
+            "type": "string"
+          },
+          {
+            "description": "Office of Health Workforce Development (OHWD) region\r\n",
+            "name": "ohwd_region",
+            "title": "OHWD region",
+            "type": "string"
+          },
+          {
+            "description": "Diagnosis group for dental-related condition\r\n",
+            "name": "diag_group",
+            "title": "Diagnosis group",
+            "type": "string"
+          },
+          {
+            "description": "Emergency department visit rate for diagnosis group per 100,000 population\r\n",
+            "name": "EDRate",
+            "title": "ED visit rate",
+            "type": "number"
+          },
+          {
+            "description": "Statewide emergency department visit rate for diagnosis group per 100,000 population\r\n",
+            "name": "statewideEDRate",
+            "title": "Statewide ED visit rate",
+            "type": "number"
+          },
+          {
+            "description": "Dental specialist supply rate per 100,000 population\r\n",
+            "name": "dentistRate",
+            "title": "Dentist supply rate",
+            "type": "number"
+          },
+          {
+            "description": "Statewide dental specialist supply rate per 100,000 population\r\n",
+            "name": "statewideDentRate",
+            "title": "Statewide dentist supply rate",
+            "type": "number"
+          },
+          {
+            "description": "Oral health provider supply rate per 100,000 population\r\n",
+            "name": "OHProvRate",
+            "title": "Oral Health Provider Rate",
+            "type": "number"
+          },
+          {
+            "description": "Statewide oral health provider supply rate per 100,000 population\r\n",
+            "name": "statewideOHProvRate",
+            "title": "Statewide Oral Health Provider Rate",
+            "type": "number"
+          },
+          {
+            "description": "Binned group for dental-related ED visit rate\r\n",
+            "name": "binED",
+            "title": "Binned group for ED visit",
+            "type": "string"
+          },
+          {
+            "description": "Binned group for dentist supply rate\r\n",
+            "name": "binDentrate",
+            "title": "Binned group for dentist supply",
+            "type": "string"
+          },
+          {
+            "description": "Binned group for oral health provider rate\r\n",
+            "name": "binOHProv",
+            "title": "Binned group for oral health provider",
+            "type": "string"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "https://data.chhs.ca.gov/dataset/fd6fe1cc-a973-4318-98fb-ed58b73f3d9b/resource/372e2501-eae0-4458-9936-eb6e85a4e89f/download/oral_health_ed_providers.csv",
+          "title": "Oral Health Professional Supply and Non-Traumatic Dental Emergency Department Visits"
+        }
+      ],
+      "title": "Oral Health Professional Supply and Non-Traumatic Dental Emergency Department Visits"
+    },
+    {
+      "description": "These datasets contain emergency department visit rates for non-traumatic dental conditions as well as professional supply rates for dentists and other oral health professionals who treat these conditions per county. Rates are displayed per 100,000 population. Higher emergency department visit rates for non-traumatic dental conditions may indicate a need for greater access to quality outpatient dental care. Lower dentist supply rates and oral health professional supply rates may indicate a greater need for oral health professionals in the area. Funding sources by condition are shown as percentages of dental-related emergency department visits. Counties are also grouped according to the Office of Health Workforce Development (OHWD) regions.",
+      "format": "CSV",
+      "hash": "1224192a9cc440b24c5c5eeb6ac47bdb",
+      "name": "funding-source-for-non-traumatic-dental-emergency-department-visits",
+      "path": "funding-source-for-non-traumatic-dental-emergency-department-visits.csv",
+      "schema": {
+        "fields": [
+          {
+            "description": "Office of Health Workforce Development (OHWD) region\r\n",
+            "name": "ohwd_region",
+            "title": "OHWD region",
+            "type": "string"
+          },
+          {
+            "description": "Diagnosis group for dental-related condition\r\n",
+            "name": "diag_group",
+            "title": "Diagnosis group",
+            "type": "string"
+          },
+          {
+            "description": "The payer type that was expected to pay the greatest share of the patient’s bill \r\n\r\n",
+            "name": "payer",
+            "title": "Funding source/expected payer",
+            "type": "string"
+          },
+          {
+            "description": "Proportion of all dental-related ED visits in this region and diagnosis group that have the listed funding source/expected payer\r\n\r\n",
+            "name": "percentED",
+            "title": "Percent of ED visits",
+            "type": "number"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "https://data.chhs.ca.gov/dataset/fd6fe1cc-a973-4318-98fb-ed58b73f3d9b/resource/33d9f567-4f0c-45e9-8700-0c5e3cd6a358/download/oral_health_ed_payers.csv",
+          "title": "Funding Source for Non-Traumatic Dental Emergency Department Visits"
+        }
+      ],
+      "title": "Funding Source for Non-Traumatic Dental Emergency Department Visits"
+    },
+    {
+      "format": "XLSX",
+      "hash": "bf53af35f95e7a3e66b9870c29fb1dd3",
+      "name": "diagnosis-to-oral-health-professional-specialties-list",
+      "path": "diagnosis-to-oral-health-professional-specialties-list.xlsx",
+      "schema": {
+        "fields": [
+          {
+            "name": "Dental Conditions",
+            "type": "string"
+          },
+          {
+            "name": "Dental Specialties",
+            "type": "string"
+          },
+          {
+            "name": "Oral Health Professional Specialties",
+            "type": "string"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "https://data.chhs.ca.gov/dataset/fd6fe1cc-a973-4318-98fb-ed58b73f3d9b/resource/ea0b2288-f48c-4bf1-be42-0bf1c2afc240/download/diagnosis-oralhealthprofessionals-specialties-list.xlsx",
+          "title": "Diagnosis To Oral Health Professional Specialties List"
+        }
+      ],
+      "title": "Diagnosis To Oral Health Professional Specialties List"
+    }
+  ],
+  "secondary_sources": "",
+  "sources": [
+    {
+      "name": "Department of Health Care Access and Information, Healthcare Analytics Branch",
+      "web": "https://hcai.ca.gov/data-and-reports/healthcare-utilization/"
+    }
+  ],
+  "temporal_coverage": "2023 and 2024 (Due to data collection timelines, this product uses the 2023 Patient Discharge Data, 2023 Emergency Department Data, and Health Workforce Data as of July 3, 2024)",
+  "title": "Oral Health Professional Supply and Non-Traumatic Dental Emergency Department Visits"
+}

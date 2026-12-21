@@ -1,0 +1,241 @@
+ohwd_region,diag_group,payer,percentED
+Central Coast,Dental caries,All Other Payers,0.0017221584
+Central Coast,Dental caries,Medi-Cal,0.6354764638
+Central Coast,Dental caries,Medicare,0.1021814007
+Central Coast,Dental caries,Other Government,0.0086107922
+Central Coast,Dental caries,Private Health Insurance,0.2020665901
+Central Coast,Dental caries,Self-Pay or Uninsured,0.0499425947
+Central Coast,Diseases of pulp and periapical tissues,All Other Payers,0.0016989467
+Central Coast,Diseases of pulp and periapical tissues,Medi-Cal,0.6055045872
+Central Coast,Diseases of pulp and periapical tissues,Medicare,0.1260618417
+Central Coast,Diseases of pulp and periapical tissues,Other Government,0.0112130479
+Central Coast,Diseases of pulp and periapical tissues,Private Health Insurance,0.2062521237
+Central Coast,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0492694529
+Central Coast,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.00472953
+Central Coast,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.5858705291
+Central Coast,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1232633757
+Central Coast,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0135973988
+Central Coast,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.2222879101
+Central Coast,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0502512563
+Central Coast,Other dental conditions,All Other Payers,0.0060773481
+Central Coast,Other dental conditions,Medi-Cal,0.5031767956
+Central Coast,Other dental conditions,Medicare,0.1972375691
+Central Coast,Other dental conditions,Other Government,0.0189226519
+Central Coast,Other dental conditions,Private Health Insurance,0.2473756906
+Central Coast,Other dental conditions,Self-Pay or Uninsured,0.0272099448
+Greater Bay Area,Dental caries,All Other Payers,0.0019282684
+Greater Bay Area,Dental caries,Medi-Cal,0.6170458928
+Greater Bay Area,Dental caries,Medicare,0.1361357501
+Greater Bay Area,Dental caries,Other Government,0.0134978789
+Greater Bay Area,Dental caries,Private Health Insurance,0.133821828
+Greater Bay Area,Dental caries,Self-Pay or Uninsured,0.0975703818
+Greater Bay Area,Diseases of pulp and periapical tissues,All Other Payers,0.0023033514
+Greater Bay Area,Diseases of pulp and periapical tissues,Medi-Cal,0.5481976275
+Greater Bay Area,Diseases of pulp and periapical tissues,Medicare,0.1484509962
+Greater Bay Area,Diseases of pulp and periapical tissues,Other Government,0.011747092
+Greater Bay Area,Diseases of pulp and periapical tissues,Private Health Insurance,0.2046527698
+Greater Bay Area,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0846481631
+Greater Bay Area,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0024969864
+Greater Bay Area,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.5564835543
+Greater Bay Area,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1341484415
+Greater Bay Area,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0148958154
+Greater Bay Area,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.206474944
+Greater Bay Area,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0855002583
+Greater Bay Area,Other dental conditions,All Other Payers,0.0044727826
+Greater Bay Area,Other dental conditions,Medi-Cal,0.4156832889
+Greater Bay Area,Other dental conditions,Medicare,0.2205462505
+Greater Bay Area,Other dental conditions,Other Government,0.0172249715
+Greater Bay Area,Other dental conditions,Private Health Insurance,0.2905405405
+Greater Bay Area,Other dental conditions,Self-Pay or Uninsured,0.051532166
+Inland Empire,Dental caries,All Other Payers,0.0011627907
+Inland Empire,Dental caries,Medi-Cal,0.6680232558
+Inland Empire,Dental caries,Medicare,0.1046511628
+Inland Empire,Dental caries,Other Government,0.0136627907
+Inland Empire,Dental caries,Private Health Insurance,0.135755814
+Inland Empire,Dental caries,Self-Pay or Uninsured,0.076744186
+Inland Empire,Diseases of pulp and periapical tissues,All Other Payers,0.0016574586
+Inland Empire,Diseases of pulp and periapical tissues,Medi-Cal,0.6211786372
+Inland Empire,Diseases of pulp and periapical tissues,Medicare,0.108839779
+Inland Empire,Diseases of pulp and periapical tissues,Other Government,0.0136279926
+Inland Empire,Diseases of pulp and periapical tissues,Private Health Insurance,0.1819521179
+Inland Empire,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0727440147
+Inland Empire,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0021437995
+Inland Empire,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.6553430079
+Inland Empire,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1038918206
+Inland Empire,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0136873351
+Inland Empire,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.1568271768
+Inland Empire,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0681068602
+Inland Empire,Other dental conditions,All Other Payers,0.0026381006
+Inland Empire,Other dental conditions,Medi-Cal,0.5681509313
+Inland Empire,Other dental conditions,Medicare,0.1573267248
+Inland Empire,Other dental conditions,Other Government,0.0237429051
+Inland Empire,Other dental conditions,Private Health Insurance,0.195938924
+Inland Empire,Other dental conditions,Self-Pay or Uninsured,0.0522024143
+Los Angeles County,Dental caries,All Other Payers,0.0027483314
+Los Angeles County,Dental caries,Medi-Cal,0.6431095406
+Los Angeles County,Dental caries,Medicare,0.1097369454
+Los Angeles County,Dental caries,Other Government,0.0212014134
+Los Angeles County,Dental caries,Private Health Insurance,0.1480172752
+Los Angeles County,Dental caries,Self-Pay or Uninsured,0.0751864939
+Los Angeles County,Diseases of pulp and periapical tissues,All Other Payers,0.0020217336
+Los Angeles County,Diseases of pulp and periapical tissues,Medi-Cal,0.5917361638
+Los Angeles County,Diseases of pulp and periapical tissues,Medicare,0.1205458681
+Los Angeles County,Diseases of pulp and periapical tissues,Other Government,0.015415719
+Los Angeles County,Diseases of pulp and periapical tissues,Private Health Insurance,0.1993934799
+Los Angeles County,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0708870356
+Los Angeles County,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.002554931
+Los Angeles County,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.6098109351
+Los Angeles County,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1027082269
+Los Angeles County,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0185998978
+Los Angeles County,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.1966274911
+Los Angeles County,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0696985181
+Los Angeles County,Other dental conditions,All Other Payers,0.0023887728
+Los Angeles County,Other dental conditions,Medi-Cal,0.5394893998
+Los Angeles County,Other dental conditions,Medicare,0.1660197074
+Los Angeles County,Other dental conditions,Other Government,0.0164974619
+Los Angeles County,Other dental conditions,Private Health Insurance,0.2215213497
+Los Angeles County,Other dental conditions,Self-Pay or Uninsured,0.0540833085
+Northern,Dental caries,All Other Payers,0.0011355034
+Northern,Dental caries,Medi-Cal,0.7017411052
+Northern,Dental caries,Medicare,0.1025738077
+Northern,Dental caries,Other Government,0.0128690386
+Northern,Dental caries,Private Health Insurance,0.1279333838
+Northern,Dental caries,Self-Pay or Uninsured,0.0537471612
+Northern,Diseases of pulp and periapical tissues,All Other Payers,0.0012646793
+Northern,Diseases of pulp and periapical tissues,Medi-Cal,0.6961156278
+Northern,Diseases of pulp and periapical tissues,Medicare,0.1168925023
+Northern,Diseases of pulp and periapical tissues,Other Government,0.0130081301
+Northern,Diseases of pulp and periapical tissues,Private Health Insurance,0.1158084914
+Northern,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0569105691
+Northern,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0026666667
+Northern,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.6861333333
+Northern,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1106666667
+Northern,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0109333333
+Northern,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.136
+Northern,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0536
+Northern,Other dental conditions,All Other Payers,0.004077472
+Northern,Other dental conditions,Medi-Cal,0.5582059123
+Northern,Other dental conditions,Medicare,0.2085626911
+Northern,Other dental conditions,Other Government,0.0209989806
+Northern,Other dental conditions,Private Health Insurance,0.1716615698
+Northern,Other dental conditions,Self-Pay or Uninsured,0.0364933741
+Orange County,Dental caries,All Other Payers,0.0027247956
+Orange County,Dental caries,Medi-Cal,0.6548592189
+Orange County,Dental caries,Medicare,0.0962761126
+Orange County,Dental caries,Other Government,0.0063578565
+Orange County,Dental caries,Private Health Insurance,0.1544050863
+Orange County,Dental caries,Self-Pay or Uninsured,0.0853769301
+Orange County,Diseases of pulp and periapical tissues,All Other Payers,0.0006176652
+Orange County,Diseases of pulp and periapical tissues,Medi-Cal,0.5861642989
+Orange County,Diseases of pulp and periapical tissues,Medicare,0.1161210624
+Orange County,Diseases of pulp and periapical tissues,Other Government,0.0111179741
+Orange County,Diseases of pulp and periapical tissues,Private Health Insurance,0.2217418159
+Orange County,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0642371834
+Orange County,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0014814815
+Orange County,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.5995061728
+Orange County,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1027160494
+Orange County,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0079012346
+Orange County,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.2232098765
+Orange County,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0651851852
+Orange County,Other dental conditions,All Other Payers,0.002707734
+Orange County,Other dental conditions,Medi-Cal,0.5202233881
+Orange County,Other dental conditions,Medicare,0.1903875444
+Orange County,Other dental conditions,Other Government,0.0077847351
+Orange County,Other dental conditions,Private Health Insurance,0.2464037908
+Orange County,Other dental conditions,Self-Pay or Uninsured,0.0324928076
+Sacramento Area,Dental caries,All Other Payers,0.0003125977
+Sacramento Area,Dental caries,Medi-Cal,0.6952172554
+Sacramento Area,Dental caries,Medicare,0.1019068459
+Sacramento Area,Dental caries,Other Government,0.0231322288
+Sacramento Area,Dental caries,Private Health Insurance,0.108783995
+Sacramento Area,Dental caries,Self-Pay or Uninsured,0.0706470772
+Sacramento Area,Diseases of pulp and periapical tissues,All Other Payers,0.0001934236
+Sacramento Area,Diseases of pulp and periapical tissues,Medi-Cal,0.6408123791
+Sacramento Area,Diseases of pulp and periapical tissues,Medicare,0.1191489362
+Sacramento Area,Diseases of pulp and periapical tissues,Other Government,0.0181818182
+Sacramento Area,Diseases of pulp and periapical tissues,Private Health Insurance,0.1518375242
+Sacramento Area,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0698259188
+Sacramento Area,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0012569582
+Sacramento Area,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.6372777878
+Sacramento Area,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.0978631711
+Sacramento Area,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0190339379
+Sacramento Area,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.1659184773
+Sacramento Area,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0786496678
+Sacramento Area,Other dental conditions,All Other Payers,0.0023500309
+Sacramento Area,Other dental conditions,Medi-Cal,0.506122449
+Sacramento Area,Other dental conditions,Medicare,0.1830550402
+Sacramento Area,Other dental conditions,Other Government,0.0166975881
+Sacramento Area,Other dental conditions,Private Health Insurance,0.2413110699
+Sacramento Area,Other dental conditions,Self-Pay or Uninsured,0.0504638219
+San Diego Area,Dental caries,All Other Payers,0.0042475728
+San Diego Area,Dental caries,Medi-Cal,0.6322815534
+San Diego Area,Dental caries,Medicare,0.1383495146
+San Diego Area,Dental caries,Other Government,0.0224514563
+San Diego Area,Dental caries,Private Health Insurance,0.145631068
+San Diego Area,Dental caries,Self-Pay or Uninsured,0.057038835
+San Diego Area,Diseases of pulp and periapical tissues,All Other Payers,0.0032374101
+San Diego Area,Diseases of pulp and periapical tissues,Medi-Cal,0.5589928058
+San Diego Area,Diseases of pulp and periapical tissues,Medicare,0.1482014388
+San Diego Area,Diseases of pulp and periapical tissues,Other Government,0.0161870504
+San Diego Area,Diseases of pulp and periapical tissues,Private Health Insurance,0.2165467626
+San Diego Area,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0568345324
+San Diego Area,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0019518543
+San Diego Area,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.6034482759
+San Diego Area,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1057254392
+San Diego Area,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0243981783
+San Diego Area,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.2101496422
+San Diego Area,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0543266103
+San Diego Area,Other dental conditions,All Other Payers,0.006665887
+San Diego Area,Other dental conditions,Medi-Cal,0.4422874518
+San Diego Area,Other dental conditions,Medicare,0.2158811835
+San Diego Area,Other dental conditions,Other Government,0.0367208514
+San Diego Area,Other dental conditions,Private Health Insurance,0.265349082
+San Diego Area,Other dental conditions,Self-Pay or Uninsured,0.0330955444
+San Joaquin Valley,Dental caries,All Other Payers,0.001442704
+San Joaquin Valley,Dental caries,Medi-Cal,0.7341302556
+San Joaquin Valley,Dental caries,Medicare,0.0768755153
+San Joaquin Valley,Dental caries,Other Government,0.0086562242
+San Joaquin Valley,Dental caries,Private Health Insurance,0.1108821105
+San Joaquin Valley,Dental caries,Self-Pay or Uninsured,0.0680131904
+San Joaquin Valley,Diseases of pulp and periapical tissues,All Other Payers,0.0012548801
+San Joaquin Valley,Diseases of pulp and periapical tissues,Medi-Cal,0.6996653653
+San Joaquin Valley,Diseases of pulp and periapical tissues,Medicare,0.0773842722
+San Joaquin Valley,Diseases of pulp and periapical tissues,Other Government,0.0105967652
+San Joaquin Valley,Diseases of pulp and periapical tissues,Private Health Insurance,0.1426380368
+San Joaquin Valley,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0684606804
+San Joaquin Valley,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0013650014
+San Joaquin Valley,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.6834561835
+San Joaquin Valley,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.0842205842
+San Joaquin Valley,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0113295113
+San Joaquin Valley,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.1517881518
+San Joaquin Valley,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0678405678
+San Joaquin Valley,Other dental conditions,All Other Payers,0.0033428165
+San Joaquin Valley,Other dental conditions,Medi-Cal,0.619487909
+San Joaquin Valley,Other dental conditions,Medicare,0.1349217639
+San Joaquin Valley,Other dental conditions,Other Government,0.0215504979
+San Joaquin Valley,Other dental conditions,Private Health Insurance,0.1776671408
+San Joaquin Valley,Other dental conditions,Self-Pay or Uninsured,0.043029872
+Sierra,Dental caries,All Other Payers,0
+Sierra,Dental caries,Medi-Cal,0.652173913
+Sierra,Dental caries,Medicare,0.1242236025
+Sierra,Dental caries,Other Government,0.0124223602
+Sierra,Dental caries,Private Health Insurance,0.1645962733
+Sierra,Dental caries,Self-Pay or Uninsured,0.0465838509
+Sierra,Diseases of pulp and periapical tissues,All Other Payers,0
+Sierra,Diseases of pulp and periapical tissues,Medi-Cal,0.5693430657
+Sierra,Diseases of pulp and periapical tissues,Medicare,0.1082725061
+Sierra,Diseases of pulp and periapical tissues,Other Government,0.0182481752
+Sierra,Diseases of pulp and periapical tissues,Private Health Insurance,0.2323600973
+Sierra,Diseases of pulp and periapical tissues,Self-Pay or Uninsured,0.0717761557
+Sierra,Loss of teeth and similar disorders of teeth and supporting structures,All Other Payers,0.0047169811
+Sierra,Loss of teeth and similar disorders of teeth and supporting structures,Medi-Cal,0.5518867925
+Sierra,Loss of teeth and similar disorders of teeth and supporting structures,Medicare,0.1556603774
+Sierra,Loss of teeth and similar disorders of teeth and supporting structures,Other Government,0.0220125786
+Sierra,Loss of teeth and similar disorders of teeth and supporting structures,Private Health Insurance,0.1965408805
+Sierra,Loss of teeth and similar disorders of teeth and supporting structures,Self-Pay or Uninsured,0.0691823899
+Sierra,Other dental conditions,All Other Payers,0.0082758621
+Sierra,Other dental conditions,Medi-Cal,0.4179310345
+Sierra,Other dental conditions,Medicare,0.2289655172
+Sierra,Other dental conditions,Other Government,0.0524137931
+Sierra,Other dental conditions,Private Health Insurance,0.2565517241
+Sierra,Other dental conditions,Self-Pay or Uninsured,0.035862069
